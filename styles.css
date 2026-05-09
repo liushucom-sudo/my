@@ -1,0 +1,15 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1117; color: #eee; }
+.toolbar { position: sticky; top: 0; z-index: 5; padding: 10px; background: #171a22; border-bottom: 1px solid #2a2f3b; }
+.row { display: flex; gap: 8px; align-items: center; margin-bottom: 6px; flex-wrap: wrap; }
+button, input, select { background: #212737; color: #eee; border: 1px solid #394055; border-radius: 6px; padding: 6px 8px; }
+main { display: flex; height: calc(100vh - 160px); }
+.file-panel { width: 300px; border-right: 1px solid #2a2f3b; overflow: auto; }
+#fileList { list-style: none; margin: 0; padding: 0; }
+#fileList li { padding: 8px; border-bottom: 1px solid #232939; cursor: pointer; }
+#fileList li.selected { background: #2b3652; }
+#canvasViewport { position: relative; overflow: hidden; flex: 1; }
+#canvasStage { position: absolute; left: 0; top: 0; width: 8000px; height: 8000px; transform-origin: 0 0; }
+.asset { position: absolute; border: 1px solid #444; background: #111; }
+.asset img, .asset video { width: 260px; height: 180px; object-fit: cover; display: block; }
+.paths span { margin-right: 16px; }

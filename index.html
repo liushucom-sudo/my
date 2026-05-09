@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>媒体无限画布整理器</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="toolbar">
+    <div class="row">
+      <button id="pickCurrentBtn">读取当前目录</button>
+      <button id="pickFolderBtn">选择工作文件夹</button>
+      <button id="refreshBtn">刷新</button>
+      <button id="openWorkBtn">打开工作目录</button>
+      <select id="workFavorites"></select>
+      <button id="saveWorkFavBtn">收藏工作目录</button>
+      <button id="clearWorkFavBtn">清空工作收藏</button>
+    </div>
+    <div class="row">
+      <label><input type="checkbox" id="showImages" checked /> 图片</label>
+      <label><input type="checkbox" id="showVideos" checked /> 视频</label>
+      <input id="namePrefix" placeholder="命名前缀" />
+      <label>起始编号 <button id="minusStart">-</button><input id="startNumber" type="number" min="1" value="1" /><button id="plusStart">+</button></label>
+      <span id="namePreview"></span>
+    </div>
+    <div class="row">
+      <button id="pickTargetBtn">选择目标拷贝路径</button>
+      <button id="openTargetBtn">打开目标目录</button>
+      <select id="targetFavorites"></select>
+      <button id="saveTargetFavBtn">收藏目标目录</button>
+      <button id="clearTargetFavBtn">清空目标收藏</button>
+      <button id="copyAllBtn">一键复制整理到目标目录</button>
+    </div>
+    <div class="row paths">
+      <span>工作路径: <b id="workPath">未选择</b></span>
+      <span>目标路径: <b id="targetPath">未选择</b></span>
+    </div>
+  </header>
+
+  <main>
+    <aside class="file-panel">
+      <ul id="fileList"></ul>
+    </aside>
+    <section id="canvasViewport">
+      <div id="canvasStage"></div>
+    </section>
+  </main>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>
